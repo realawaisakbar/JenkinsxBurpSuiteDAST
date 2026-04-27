@@ -3,7 +3,7 @@ This is a demo file. Please ensure that the burp-api-key is stored in Jenkins cr
 Also, ensure that the BURP_ENTERPRISE_SERVER_URL, BURP_CORRELATION_ID, and BURP_FOLDER_ID parameters are configured accordingly.
 
 For details, please refer to this article:
-https://medium.com/@awaisakbarofficial/
+https://medium.com/@awaisakbarofficial/integrating-burp-suite-dast-with-jenkins-for-automated-security-in-ci-cd-pipelines-092569578090
 */
 
 pipeline {
